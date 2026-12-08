@@ -417,3 +417,4 @@ programming, battery answers of RA3 sensors.
 - [ ] Docker Hub rate limits: `build.yml` / `release.yml` still pull from
       Docker Hub (the CI build uses `mirror.gcr.io`).
 - 2026-12-08 — Logo: permitted; header logo of https://www.lutron.com/us/en (/us/themes/custom/lutron/logo-black.svg, saved as is); the Trademark Guidelines PDF linked from https://www.lutron.com/us/en/terms/legal (assets.lutron.com/a/documents/lutron_trademark_style_guide.pdf) could not be read (Imperva bot challenge), no prohibition seen elsewhere: TO REVIEW; holder Lutron Electronics Co., Inc. (name read on the legal page, trademark ownership not stated there). No THIRD_PARTY_NOTICES.md in this repo.
+- 2026-12-08 — Logo removed as a precaution: the Trademark Guidelines PDF (assets.lutron.com/a/documents/lutron_trademark_style_guide.pdf) is behind an Imperva bot challenge and unreadable; notice kept.

@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the Lutron logo removed (its trademark guidelines could not be read); the trademark notice stays
+
 ## [0.1.4] - 2026-12-08
 
 ### Changed
