@@ -212,5 +212,4 @@ and no certificate or key is ever included. Room and device names are kept,
 since they explain your setup; rename them in the dump if you prefer. When
 the bridge is not connected, only the connection state is written.
 
-Not affiliated with Lutron Electronics. Lutron, Caséta, Pico, RadioRA and
-HomeWorks are trademarks of Lutron Electronics Co., Inc.
+Lutron and its logo are trademarks of Lutron Electronics Co., Inc., as are Caséta, Pico, RadioRA and HomeWorks. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lutron Electronics Co., Inc.

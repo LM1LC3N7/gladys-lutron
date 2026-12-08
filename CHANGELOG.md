@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Cover: the official logo of Lutron (with its trademark notice)
 - Docs: Caséta checked on real hardware (Smart Hub L-BDG2 and a Diva dimmer:
   pairing, discovery, control); the other systems are tested against the
   recorded answers of pylutron-caseta, testers wanted.

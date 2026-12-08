@@ -231,5 +231,4 @@ pièces et des appareils sont conservés, car ils expliquent votre
 installation ; renommez-les dans l'export si vous préférez. Quand le bridge
 n'est pas connecté, seul l'état de la connexion est écrit.
 
-Non affilié à Lutron Electronics. Lutron, Caséta, Pico, RadioRA et
-HomeWorks sont des marques de Lutron Electronics Co., Inc.
+Lutron et son logo sont des marques de Lutron Electronics Co., Inc., tout comme Caséta, Pico, RadioRA et HomeWorks. Cette intégration est non officielle, sans lien avec Lutron Electronics Co., Inc. ni approuvée par Lutron Electronics Co., Inc.

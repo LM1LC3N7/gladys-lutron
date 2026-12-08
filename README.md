@@ -66,6 +66,5 @@ npm run validate:manifest   # Gladys store validator
 
 ## Disclaimer
 
-Not affiliated with or endorsed by Lutron Electronics. Lutron, Caséta, Pico,
-RadioRA and HomeWorks are trademarks of Lutron Electronics Co., Inc. LEAP is
+Lutron and its logo are trademarks of Lutron Electronics Co., Inc., as are Caséta, Pico, RadioRA and HomeWorks. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lutron Electronics Co., Inc. LEAP is
 not publicly documented by Lutron and a firmware update may change it.
